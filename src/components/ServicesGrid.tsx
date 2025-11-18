@@ -33,7 +33,7 @@ const ServicesGrid = () => {
               // <Card
               <div
                 key={service.id}
-                className="border-2 hover:border-primary hover:shadow-medium transition-all duration-300 group animate-slide-up"
+                className="border hover:border-primary hover:shadow-medium transition-all duration-300 group animate-slide-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 {/* <CardContent  */}

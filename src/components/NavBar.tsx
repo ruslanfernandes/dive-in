@@ -49,14 +49,12 @@ const NavBar = () => {
             className="flex items-center space-x-2 group"
             aria-label="Go to home"
           >
-            <div className="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
-              <span className="text-primary-foreground font-bold text-lg md:text-xl">
-                D
-              </span>
+            <div className="w-8 h-8 md:w-10 lg:w-25 md:h-10 rounded-lg flex items-center justify-center ">
+              <img src="divein-logo.svg" alt="logo" />
             </div>
-            <span className="text-base md:text-xl font-bold text-ocean-deep hidden sm:inline">
+            {/* <span className="text-base md:text-xl font-bold text-ocean-deep hidden sm:inline">
               DiveIn
-            </span>
+            </span> */}
           </button>
 
           {/* Desktop Navigation */}
@@ -68,6 +66,7 @@ const NavBar = () => {
                 className="text-foreground hover:text-primary font-medium transition-colors relative group"
               >
                 {link.label}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full" />
               </button>
             ))}
           </div>

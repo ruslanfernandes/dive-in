@@ -21,7 +21,7 @@ const GalleryGrid = () => {
           {galleryImages.map((image, index) => (
             <div
               key={image.id}
-              className="group relative aspect-square overflow-hidden rounded-lg shadow-soft hover:shadow-strong transition-all duration-300 cursor-pointer animate-slide-up"
+              className="group relative aspect-square overflow-hidden border border-b-black shadow-soft hover:shadow-strong transition-all duration-300 cursor-pointer animate-slide-up"
               style={{ animationDelay: `${index * 50}ms` }}
             >
               <img

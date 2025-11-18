@@ -43,16 +43,16 @@ const Hero = () => {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto animate-slide-up text-balance px-4">
-            Glowsiri Enterprises crafts durable, low-maintenance FRP pools with
-            premium systems across Goa. From design to construction, maintenance
-            to renovation — we bring your aquatic vision to life.
+            DiveIn crafts durable, low-maintenance FRP pools with premium
+            systems across Goa. From design to construction, maintenance to
+            renovation — we bring your aquatic vision to life.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up px-4">
             <Button
               size="lg"
               onClick={scrollToGallery}
-              className="text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 shadow-medium hover:shadow-strong transition-shadow"
+              className="text-white sm:text-lg px-6 sm:px-8 py-5 bg-a-70 sm:py-6 shadow-medium hover:shadow-strong transition-shadow"
             >
               See Gallery
             </Button>
@@ -63,7 +63,7 @@ const Hero = () => {
                 (window.location.href =
                   "mailto:info@glowsiri.com?subject=Pool Consultation")
               }
-              className="text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6"
+              className="text-base sm:text-lg px-6 border border-black sm:px-8 py-5 sm:py-6"
             >
               Schedule Consultation
             </Button>

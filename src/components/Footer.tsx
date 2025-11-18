@@ -12,7 +12,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-ocean-deep text-white py-12">
+    <footer className="bg-a-80 text-white py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
@@ -35,19 +35,13 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-2">
                 <Phone size={16} />
-                <a
-                  href="tel:+919876543210"
-                  className="hover:text-primary transition-colors"
-                >
+                <a href="tel:+919876543210" className=" text-white/80">
                   +91 98765 43210
                 </a>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail size={16} />
-                <a
-                  href="mailto:info@glowsiri.com"
-                  className="hover:text-primary transition-colors"
-                >
+                <a href="mailto:info@glowsiri.com" className=" text-white/80">
                   info@glowsiri.com
                 </a>
               </div>
@@ -59,26 +53,15 @@ const Footer = () => {
             <h4 className="font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-white/80 text-sm">
               <li>
-                <button
-                  onClick={() => scrollToSection("home")}
-                  className="hover:text-primary transition-colors"
-                >
-                  Home
-                </button>
+                <button onClick={() => scrollToSection("home")}>Home</button>
               </li>
               <li>
-                <button
-                  onClick={() => scrollToSection("gallery")}
-                  className="hover:text-primary transition-colors"
-                >
+                <button onClick={() => scrollToSection("gallery")}>
                   Gallery
                 </button>
               </li>
               <li>
-                <button
-                  onClick={() => scrollToSection("about")}
-                  className="hover:text-primary transition-colors"
-                >
+                <button onClick={() => scrollToSection("about")}>
                   About Us
                 </button>
               </li>

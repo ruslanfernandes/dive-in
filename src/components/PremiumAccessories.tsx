@@ -29,7 +29,7 @@ const PremiumAccessories = () => {
             return (
               <div
                 key={accessory.id}
-                className="bg-gradient-hero border-2 hover:border-secondary hover:shadow-medium transition-all duration-300 animate-slide-up"
+                className="bg-gradient-hero border hover:border-secondary hover:shadow-medium transition-all duration-300 animate-slide-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div className="p-6 text-center">
