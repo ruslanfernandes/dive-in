@@ -1,0 +1,58 @@
+export const galleryImages = [
+  {
+    id: 1,
+    src: "/images/gallery-1.jpg",
+    alt: "Modern infinity pool with ocean view",
+    title: "Infinity Pool - Luxury Villa",
+    category: "Infinity Pool",
+  },
+  {
+    id: 2,
+    src: "/images/gallery-2.jpg",
+    alt: "Family-friendly FRP swimming pool with shallow area",
+    title: "Family Pool - Residential",
+    category: "Family Pool",
+  },
+  {
+    id: 3,
+    src: "/images/gallery-3.jpg",
+    alt: "Olympic-size lap pool for fitness",
+    title: "Lap Pool - Fitness Center",
+    category: "Lap Pool",
+  },
+  {
+    id: 4,
+    src: "/images/gallery-4.jpg",
+    alt: "Spa-integrated pool with hydrotherapy jets",
+    title: "Spa Pool - Private Resort",
+    category: "Spa Integration",
+  },
+  {
+    id: 5,
+    src: "/images/gallery-5.jpg",
+    alt: "Pool with LED underwater lighting at night",
+    title: "LED Lighting Installation",
+    category: "Accessories",
+  },
+  {
+    id: 6,
+    src: "/images/gallery-6.jpg",
+    alt: "Pool renovation project before and after",
+    title: "Pool Renovation - Restored",
+    category: "Renovation",
+  },
+  {
+    id: 7,
+    src: "/images/gallery-7.jpg",
+    alt: "Commercial FRP pool at hotel",
+    title: "Hotel Pool - Commercial",
+    category: "Commercial",
+  },
+  {
+    id: 8,
+    src: "/images/gallery-8.jpg",
+    alt: "Custom shaped FRP pool with water features",
+    title: "Custom Design - Water Features",
+    category: "Custom Design",
+  },
+];
