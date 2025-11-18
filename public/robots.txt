@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dive-in-one.vercel.app/sitemap.xml
