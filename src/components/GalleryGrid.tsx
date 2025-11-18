@@ -1,12 +1,6 @@
-import { useState } from "react";
 import { galleryImages } from "../data/gallery";
-import { X } from "lucide-react";
 
 const GalleryGrid = () => {
-  const [selectedImage, setSelectedImage] = useState<
-    (typeof galleryImages)[0] | null
-  >(null);
-
   return (
     <section
       id="gallery"
@@ -29,7 +23,6 @@ const GalleryGrid = () => {
               key={image.id}
               className="group relative aspect-square overflow-hidden rounded-lg shadow-soft hover:shadow-strong transition-all duration-300 cursor-pointer animate-slide-up"
               style={{ animationDelay: `${index * 50}ms` }}
-              onClick={() => setSelectedImage(image)}
             >
               <img
                 src={image.src}
